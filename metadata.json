@@ -1,0 +1,7 @@
+{
+  "name": "AI 智学助手",
+  "description": "一个功能强大的教育辅助工具，支持知识点出题、题目衍生以及拍照批改作业，助力高效教学与学习。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
